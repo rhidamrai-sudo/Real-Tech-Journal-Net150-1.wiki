@@ -7,4 +7,4 @@ This is me ipconfing /all the windows.
 
 This one is for Linux wireshark
 <img width="1274" height="852" alt="image" src="https://github.com/user-attachments/assets/9296f737-1ebe-4431-ad28-5a4558a7831d" />
-
+this is me doing an ipcofngi /all on lunix
