@@ -45,9 +45,11 @@ there was a total of 10 hops, and the names of there router where
 142.251.157.119.
 
 The comand nslookup and what i fit to query the DNS.
+
 <img width="259" height="41" alt="image" src="https://github.com/user-attachments/assets/a969a8b4-16aa-4422-8280-07225b448b32" />
 
 This is the coammand nslookup and connected to bing.com
+
 <img width="298" height="152" alt="image" src="https://github.com/user-attachments/assets/8c289c45-2f6d-4fc8-9fc2-4a13cc8f1fad" />
 
 The total amount of hop I got was two.
@@ -58,6 +60,7 @@ The secound one was:150.171.28.10
 
 
 This one I used nslookup for www.champlain.edu
+
 
 <img width="356" height="118" alt="image" src="https://github.com/user-attachments/assets/a98701da-3109-4704-ac44-1bb4481073d3" />
 
