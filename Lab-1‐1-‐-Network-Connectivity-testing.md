@@ -7,7 +7,7 @@ Subnest Mask is: 255.255.255.0
 Default Gatewqay is: 10.0.17.2
 <img width="841" height="213" alt="image" src="https://github.com/user-attachments/assets/ad064496-02f5-462b-8917-98f59d2feaa5" />
 
-the one below is the ipconfig /all
+        the one below is the ipconfig /all
 
 the physcial address is: 10.0.17.33
 
