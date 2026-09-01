@@ -1,6 +1,9 @@
 testing the Ipconfig on the windows
+
 the IPv4 address is: 10.0.17.33
+
 Subnest Mask is: 255.255.255.0
+
 Default Gatewqay is: 10.0.17.2
 <img width="841" height="213" alt="image" src="https://github.com/user-attachments/assets/ad064496-02f5-462b-8917-98f59d2feaa5" />
 This is the ipconfig /all
