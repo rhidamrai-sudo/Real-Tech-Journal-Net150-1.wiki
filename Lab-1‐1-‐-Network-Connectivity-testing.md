@@ -63,7 +63,7 @@ This one I used nslookup for www.champlain.edu
 
 There was one hop count to the line.
 
-and the IP address given was:23.185.0.3
+and the IP address given was: 23.185.0.3
 
 
 
