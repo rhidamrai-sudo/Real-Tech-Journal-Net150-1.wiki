@@ -1,1 +1,5 @@
-a
+A brief (one sentence) summary describing what you did in the lab. What I did in the lab was ruing an ping command from my windows proxmox, and using wireshark capturing the travel between the default gateway, and computer first, then I stop the wireshark computer, and filter for icmp only, and check for the mac addresses, source, and destination, after putting the information into the google doc, then we wrote down the nic mac address, and nic default gateway, lastly we repeated the wireshark capture but this time for www.timeslive.co.za as the destination address, and started the computer again, then we recorded that data down in google doc.
+
+the use of the filtering since wireshark will most likely start having multiple commands happening and causing the important information I am looking for to be drowned down.
+
+Just making sure that I did not mix up the nic mac address and the normal mac address, I just made sure I carefully differentiate them.
