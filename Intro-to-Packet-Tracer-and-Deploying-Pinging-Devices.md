@@ -2,4 +2,4 @@ in this we created a virtual simulation of a switch, and used the tools given to
 
 I did not really find anything that was useful other than it being straight forward.
 
-I ran into a mostly personal problem that was just singing into the tool needed to complete this task.
+I ran into a mostly personal problem that was just signing into the tool needed to complete this task.
