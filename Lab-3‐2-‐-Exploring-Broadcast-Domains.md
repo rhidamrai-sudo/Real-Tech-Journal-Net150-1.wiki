@@ -1,11 +1,10 @@
-A brief (one sentence) summary describing what you did in the lab.
+
+we used Wireshark to Ping the google DNS server, and are partners Ip address, then check if they had the same mac address on the computer.
 
 
-Any commands or instructions that you found useful and will need to use again in the future.
+not really since the commands are the same as the previse lab.
 
 
-Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
+none at all.
 
-
-Labs will also contain specific items to include or questions to answer within your tech journal. (For this lab, you'll find them at the very end of this document.)
-
+to look through a network traffic you can filter out any unnecessary protocols, and Arp is an address routing protocol is used to match local source Ip address and mac
