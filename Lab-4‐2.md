@@ -1,0 +1,1 @@
+The most difficult part of this was how to open the PDU to check if the connection was working, and how to set up a router to talk to another router so two different computers can communicate with each other. There are video steps I found to figure it out; the rest was filling out the information for it to work
