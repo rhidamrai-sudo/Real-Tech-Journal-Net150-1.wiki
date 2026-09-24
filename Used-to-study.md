@@ -5,9 +5,13 @@ Top to bottom: Application, presentation, session, Transport, Network, data link
 Common Network Topologies (Bus, star, ring...):
 
 Star Topology: All devices connect to a central hub or switch
+
 Bus Topology: All devices attach to a single central cable, called the backbone or bus.
+
 Ring Topology: Devices connect in a circular loop where data travels from one device to the next.
+
 Tree Topology: A hierarchical structure combining characteristics of star and bus layouts.
+
 Hybrid Topology: A combination of two or more distinct base topologies (such as star-ring).
 
 Format of MAC addresses: a 48-bit binary value written as 12 hexadecimal digits, typically grouped into six pairs, like this: 00:1A:2B:3C:4D:5E
