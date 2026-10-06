@@ -1,1 +1,1 @@
-Reflect on the Packet Tracer portion of your lab.  What gave you the most difficulty and what lessons learned do you wish to carry forward? It can be a continuation of deliverable 1 if you wish.
+The most difficult was making sure that I re-check my tables, of  the network so it was correct to implement
