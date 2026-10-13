@@ -1,0 +1,1 @@
+entry for configuring static routes so that you can use it as a reference for future labs:
