@@ -1,1 +1,2 @@
-entry for configuring static routes so that you can use it as a reference for future labs:
+Entry for configuring static routes so that you can use it as a reference for future labs:
+The first step is making sure you pick the correct network that is transmitting to the other router, then add the subnet mask, and lastly the hops it will take, basically the router it is going to; then add another, but this time only the hops have to change to the network.
