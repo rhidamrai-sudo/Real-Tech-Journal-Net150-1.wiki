@@ -24,18 +24,26 @@ UID: Last 3 bytes (3C:4D:5E) identifies the device interface.
 
 Private IPv4 ranges:
 A | 10.0.0.0 – 10.255.255.255
+
 B | 172.16.0.0 – 172.31.255.255
+
 C | 192.168.0.0 – 192.168.255.255
 
 Subnet Masks and VLSM
 A subnet mask separates the network portion from the host portion of an IP address.
 
 /24 | 255.255.255.0 | 254
+
 /25 | 255.255.255.128 | 126
+
 /26 | 255.255.255.192 | 62
+
 /27 | 255.255.255.224 | 30
+
 /28 | 255.255.255.240 | 14
+
 /29 | 255.255.255.248 | 6
+
 /30 | 255.255.255.252 | 2
 
 VLAN: Virtual LAN. Separates a physical switch into multiple logical networks.
