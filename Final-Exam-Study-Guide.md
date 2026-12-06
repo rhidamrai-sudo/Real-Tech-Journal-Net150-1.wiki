@@ -1,0 +1,67 @@
+Layer 4: Transport: Router
+End-to-end communication, ports, TCP and UDP
+
+
+Layer 3: Network: Multilayer Switch
+Logical addressing and routing using IP addresses
+
+
+Layer 2: Data Link: Switch
+MAC addresses, frames, switches and VLANs
+
+
+Layer 1: Physical: HUB
+Cables, connectors, electrical signals and bits
+
+Addresses and Configuration
+MAC address: A physical hardware address, usually 48 bits.
+
+Example: 00:1A:2B:3C:4D:5E
+
+OUI: First 3 bytes (00:1A:2B) identifies the manufacturer.
+
+UID: Last 3 bytes (3C:4D:5E) identifies the device interface.
+
+Private IPv4 ranges:
+A | 10.0.0.0 – 10.255.255.255
+B | 172.16.0.0 – 172.31.255.255
+C | 192.168.0.0 – 192.168.255.255
+
+Subnet Masks and VLSM
+A subnet mask separates the network portion from the host portion of an IP address.
+
+/24 | 255.255.255.0 | 254
+/25 | 255.255.255.128 | 126
+/26 | 255.255.255.192 | 62
+/27 | 255.255.255.224 | 30
+/28 | 255.255.255.240 | 14
+/29 | 255.255.255.248 | 6
+/30 | 255.255.255.252 | 2
+
+VLAN: Virtual LAN. Separates a physical switch into multiple logical networks.
+
+Access port: Carries traffic for one VLAN.
+
+Trunk port: Carries traffic for multiple VLANs.
+
+VLAN number: Identifies the VLAN.
+
+Protocol | Function
+
+ICMP | Network error reporting and diagnostics; used by ping
+ARP | Finds a MAC address using an IPv4 address
+DHCP | Automatically assigns IP addresses
+HTTP | Transfers web pages
+RIPv2 | Dynamic routing protocol using hop count
+OSPF | Dynamic routing protocol using link-state information
+
+CIA
+Confidentiality | Keeps information private
+Integrity | Prevents unauthorized changes
+Availability | Keeps systems accessible
+
+IDS vs. IPS:
+
+IDS: Intrusion Detection System; detects and alerts.
+
+IPS: Intrusion Prevention System; detects and blocks threats.
