@@ -13,8 +13,11 @@ Layer| Name |Function                                       |Data Unit
 Device| OSI Layer| Function |Configuration |
 
 Hub | 1 | Sends data to every connected device Device |None
+
 Switch | 2 | Forwards frames using MAC address | VLANs, ports
+
 Multilayer Switch | 2&3 | Switching and routing | VLANS, IP Routing
+
 Router | 3 | Connects different networks | IP address, subnet mask, routes
 
 Hub = broadcasts everything.
@@ -67,12 +70,16 @@ VLAN number: Identifies the VLAN.
 Protocol | Function
 
 ICMP | Network error reporting and diagnostics; used by ping
-ARP | Finds a MAC address using an IPv4 address
-DHCP | Automatically assigns IP addresses
-HTTP | Transfers web pages
-RIPv2 | Dynamic routing protocol using hop count
-OSPF | Dynamic routing protocol using link-state information
 
+ARP | Finds a MAC address using an IPv4 address
+
+DHCP | Automatically assigns IP addresses
+
+HTTP | Transfers web pages
+
+RIPv2 | Dynamic routing protocol using hop count
+
+OSPF | Dynamic routing protocol using link-state information
 
 
 Term | Meaning
