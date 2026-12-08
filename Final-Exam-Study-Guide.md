@@ -1,13 +1,13 @@
 
-Layer Name Function                                       Data Unit
+Layer| Name |Function                                     |Data Unit
 
-4 Transport End-to-end communication, TCP/UDP             Segment
+4 |Transport |End-to-end communication, TCP/UDP             |Segment
 
-3 Network IP addressing and routing                       Packet
+3 |Network |IP addressing and routing                       |Packet
 
-2 Data Link MAC addresses, switching                      Frame
+2 |Data Link |MAC addresses, switching                      |Frame
 
-1 Physical Cables, signals, bits                          Bits
+1 |Physical |Cables, signals, bits                          |Bits
 
 Addresses and Configuration
 MAC address: A physical hardware address, usually 48 bits.
