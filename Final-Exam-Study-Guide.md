@@ -1,17 +1,43 @@
-Layer 4: Transport: Router
-End-to-end communication, ports, TCP and UDP
 
+Layer
 
-Layer 3: Network: Multilayer Switch
-Logical addressing and routing using IP addresses
+Name
 
+Function
 
-Layer 2: Data Link: Switch
-MAC addresses, frames, switches and VLANs
+Data Unit
 
+4
 
-Layer 1: Physical: HUB
-Cables, connectors, electrical signals and bits
+Transport
+
+End-to-end communication, TCP/UDP
+
+Segment
+
+3
+
+Network
+
+IP addressing and routing
+
+Packet
+
+2
+
+Data Link
+
+MAC addresses, switching
+
+Frame
+
+1
+
+Physical
+
+Cables, signals, bits
+
+Bits
 
 Addresses and Configuration
 MAC address: A physical hardware address, usually 48 bits.
