@@ -104,6 +104,8 @@ Confidentiality | Keeps information private
 Integrity | Prevents unauthorized changes
 Availability | Keeps systems accessible
 
+Firewall | A network security system that monitors and controls incoming and outgoing network traffic based on security rules.
+
 IDS vs. IPS:
 
 IDS: Intrusion Detection System; detects and alerts.
