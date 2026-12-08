@@ -107,8 +107,11 @@ tracert | Shows the route packets take | ists router hops
 nslookup | Looks up DNS information | Domain name and IP
 
 CIA
+
 Confidentiality | Keeps information private
+
 Integrity | Prevents unauthorized changes
+
 Availability | Keeps systems accessible
 
 Firewall | A network security system that monitors and controls incoming and outgoing network traffic based on security rules.
